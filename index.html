@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sun Energy — Quyosh Panellari</title>
+  <meta name="description" content="Sun Energy — O'zbekistonda quyosh panellarini o'rnatish bo'yicha yetakchi kompaniya. Arzon narx, kafolat, professional xizmat." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-sun">☀</span>
+        <span class="logo-text">Sun<strong>Energy</strong></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link" data-i18n="nav_about">Biz haqimizda</a>
+        <a href="#services" class="nav-link" data-i18n="nav_services">Xizmatlar</a>
+        <a href="#how" class="nav-link" data-i18n="nav_how">Qanday ishlaydi</a>
+        <a href="#projects" class="nav-link" data-i18n="nav_projects">Loyihalar</a>
+        <a href="#contact" class="nav-link nav-cta" data-i18n="nav_contact">Bog'lanish</a>
+      </nav>
+
+      <div class="nav-controls">
+        <!-- Lang Switcher -->
+        <div class="lang-switcher">
+          <button class="lang-btn active" data-lang="uz">UZ</button>
+          <button class="lang-btn" data-lang="ru">RU</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="theme-icon sun-icon">☀</span>
+          <span class="theme-icon moon-icon">☾</span>
+        </button>
+
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="sun-orb"></div>
+      <div class="ray-container" id="rayContainer"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badge" data-i18n="hero_badge">🌿 Barqaror kelajak uchun</div>
+      <h1 class="hero-title">
+        <span data-i18n="hero_title1">Quyosh kuchini</span><br/>
+        <em data-i18n="hero_title2">uyingizga olib keling</em>
+      </h1>
+      <p class="hero-desc" data-i18n="hero_desc">
+        Zamonaviy quyosh panellari — energiya mustaqilligi, past xarajat va toza atrof-muhit. Biz siz uchun loyihalash va o'rnatishni to'liq amalga oshiramiz.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary" data-i18n="hero_cta1">Bepul konsultatsiya</a>
+        <a href="#how" class="btn btn-ghost" data-i18n="hero_cta2">Qanday ishlaydi →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-count="500">0</span><span>+</span>
+          <span class="stat-label" data-i18n="stat1">O'rnatilgan tizim</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="12">0</span><span>+</span>
+          <span class="stat-label" data-i18n="stat2">Yil tajriba</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="98">0</span><span>%</span>
+          <span class="stat-label" data-i18n="stat3">Mijoz mamnuniyati</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-card-main">
+            <div class="panel-grid">
+              <div class="panel-cell"></div><div class="panel-cell"></div>
+              <div class="panel-cell"></div><div class="panel-cell"></div>
+              <div class="panel-cell"></div><div class="panel-cell"></div>
+              <div class="panel-cell"></div><div class="panel-cell"></div>
+              <div class="panel-cell"></div><div class="panel-cell"></div>
+              <div class="panel-cell"></div><div class="panel-cell"></div>
+            </div>
+            <div class="panel-glow"></div>
+          </div>
+          <div class="about-card-float">
+            <div class="float-icon">⚡</div>
+            <div>
+              <div class="float-val">-70%</div>
+              <div class="float-label" data-i18n="about_float">Elektr hisobi</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <div class="section-eyebrow" data-i18n="about_eyebrow">Biz kimiz</div>
+          <h2 class="section-title" data-i18n="about_title">O'zbekistondagi eng ishonchli quyosh energiyasi kompaniyasi</h2>
+          <p class="section-body" data-i18n="about_body1">
+            Sun Energy 2012 yildan beri O'zbekiston bo'ylab uylar, biznes va sanoat korxonalari uchun quyosh energiyasi tizimlarini o'rnatib kelmoqda. Bizning mutaxassislar jamoasi har bir loyihaga individual yondashuv bilan qaraydi.
+          </p>
+          <p class="section-body" data-i18n="about_body2">
+            Biz faqat sertifikatlangan, yuqori sifatli uskunalardan foydalanamiz va har bir o'rnatishga 25 yillik ishlab chiqaruvchi kafolati hamda 5 yillik texnik xizmat kafolatini beramiz.
+          </p>
+          <div class="about-features">
+            <div class="feature-item">
+              <span class="feature-icon">✓</span>
+              <span data-i18n="feat1">Bepul tekshiruv va hisob-kitob</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">✓</span>
+              <span data-i18n="feat2">Barcha ruxsatnomalar biz zimmasida</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">✓</span>
+              <span data-i18n="feat3">Kredit va to'lov imkoniyatlari</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">✓</span>
+              <span data-i18n="feat4">24/7 monitoring va qo'llab-quvvatlash</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow" data-i18n="serv_eyebrow">Xizmatlarimiz</div>
+        <h2 class="section-title" data-i18n="serv_title">Quyosh energiyasining to'liq yechimi</h2>
+        <p class="section-subtitle" data-i18n="serv_subtitle">Kichik uydan tortib katta sanoat korxonasigacha</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🏠</div>
+          <h3 data-i18n="s1_title">Uy tizimlari</h3>
+          <p data-i18n="s1_desc">Oilaviy uylar uchun 3–15 kW quvvatli tizimlar. Elektr hisobingizni 60–80% ga kamaytiring.</p>
+          <div class="service-tag">3 – 15 kW</div>
+        </div>
+        <div class="service-card service-card--featured">
+          <div class="service-badge" data-i18n="popular">Ko'p tanlanadi</div>
+          <div class="service-icon">🏢</div>
+          <h3 data-i18n="s2_title">Biznes tizimlari</h3>
+          <p data-i18n="s2_desc">Ofis, savdo markazi va korxonalar uchun 15–100 kW tizimlar. Yuqori ROI va tez o'zini qoplash.</p>
+          <div class="service-tag">15 – 100 kW</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🏭</div>
+          <h3 data-i18n="s3_title">Sanoat tizimlari</h3>
+          <p data-i18n="s3_desc">Zavodlar va yirik korxonalar uchun 100 kW dan yuqori quvvatli individual tizimlar.</p>
+          <div class="service-tag">100+ kW</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🔋</div>
+          <h3 data-i18n="s4_title">Batareya tizimlari</h3>
+          <p data-i18n="s4_desc">Kechasi ham energiyadan foydalaning. Elektr uzilganda ham uyingiz ishlaydi.</p>
+          <div class="service-tag">Energy Storage</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📊</div>
+          <h3 data-i18n="s5_title">Monitoring</h3>
+          <p data-i18n="s5_desc">Real vaqt rejimida tizim holatini kuzating. Mobil ilova orqali har doim nazorat.</p>
+          <div class="service-tag">24/7 Online</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🔧</div>
+          <h3 data-i18n="s6_title">Texnik xizmat</h3>
+          <p data-i18n="s6_desc">Kafolatli texnik xizmat, tozalash va tizim optimallashtirish. Muammosiz uzoq umr.</p>
+          <div class="service-tag">Kafolat 25 yil</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="section how" id="how">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow" data-i18n="how_eyebrow">Jarayon</div>
+        <h2 class="section-title" data-i18n="how_title">Quyosh paneli o'rnatish jarayoni</h2>
+      </div>
+      <div class="steps-wrapper">
+        <div class="steps-line"></div>
+        <div class="steps-grid">
+          <div class="step-item">
+            <div class="step-number">01</div>
+            <div class="step-content">
+              <h3 data-i18n="step1_title">Murojaat va konsultatsiya</h3>
+              <p data-i18n="step1_desc">Bepul qo'ng'iroq yoki onlayn ariza. Mutaxassisimiz ehtiyojlaringizni tushunadi.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-number">02</div>
+            <div class="step-content">
+              <h3 data-i18n="step2_title">Ob'ektni tekshirish</h3>
+              <p data-i18n="step2_desc">Mutaxassisimiz uyingizga kelib, tom va elektr tizimini bepul tekshiradi.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-number">03</div>
+            <div class="step-content">
+              <h3 data-i18n="step3_title">Loyihalash</h3>
+              <p data-i18n="step3_desc">Individual loyiha tayyorlanadi: qancha panel, qaysi joyga, necha kW quvvat.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-number">04</div>
+            <div class="step-content">
+              <h3 data-i18n="step4_title">O'rnatish</h3>
+              <p data-i18n="step4_desc">Professional jamoa 1–3 kun ichida o'rnatishni tugatadi. Biz tartibni saqlaylik.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-number">05</div>
+            <div class="step-content">
+              <h3 data-i18n="step5_title">Ishga tushirish</h3>
+              <p data-i18n="step5_desc">Tizim sinov o'tkaziladi, monitoring ulangan. Siz energiyadan foyda ko'raysiz.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow" data-i18n="proj_eyebrow">Loyihalar</div>
+        <h2 class="section-title" data-i18n="proj_title">Bizning ishlarimiz</h2>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-img project-img--1">
+            <div class="project-overlay">
+              <div class="project-kw">8.4 kW</div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 data-i18n="p1_title">Turar-joy uyi — Toshkent</h3>
+            <p data-i18n="p1_desc">21 ta panel, batareya tizimi bilan. Oylik tejash: 380,000 so'm</p>
+          </div>
+        </div>
+        <div class="project-card project-card--wide">
+          <div class="project-img project-img--2">
+            <div class="project-overlay">
+              <div class="project-kw">52 kW</div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 data-i18n="p2_title">Savdo markazi — Samarqand</h3>
+            <p data-i18n="p2_desc">130 ta panel, grid-tie tizim. Yillik tejash: 45 mln so'm</p>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-img project-img--3">
+            <div class="project-overlay">
+              <div class="project-kw">6.0 kW</div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 data-i18n="p3_title">Fermer xo'jaligi — Farg'ona</h3>
+            <p data-i18n="p3_desc">15 ta panel, nasos va sug'orishga. Yillik tejash: 12 mln so'm</p>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-img project-img--4">
+            <div class="project-overlay">
+              <div class="project-kw">120 kW</div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 data-i18n="p4_title">Ishlab chiqarish zavodi — Navoiy</h3>
+            <p data-i18n="p4_desc">300 ta panel, industrial tizim. Yillik tejash: 110 mln so'm</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CALCULATOR ===== -->
+  <section class="section calculator-section">
+    <div class="container">
+      <div class="calc-wrapper">
+        <div class="calc-text">
+          <div class="section-eyebrow" data-i18n="calc_eyebrow">Hisoblash</div>
+          <h2 class="section-title" data-i18n="calc_title">Qancha tejaysiz?</h2>
+          <p class="section-body" data-i18n="calc_body">Oylik elektr hisobingizni kiriting va taxminiy tejash miqdorini ko'ring.</p>
+        </div>
+        <div class="calc-card">
+          <div class="calc-input-group">
+            <label data-i18n="calc_label">Oylik elektr hisobi (so'm)</label>
+            <input type="number" id="calcInput" class="calc-input" placeholder="500000" min="0" />
+          </div>
+          <div class="calc-result" id="calcResult">
+            <div class="result-row">
+              <span data-i18n="calc_monthly">Oylik tejash:</span>
+              <strong id="resMontly">—</strong>
+            </div>
+            <div class="result-row">
+              <span data-i18n="calc_yearly">Yillik tejash:</span>
+              <strong id="resYearly">—</strong>
+            </div>
+            <div class="result-row result-row--highlight">
+              <span data-i18n="calc_payback">O'zini qoplash muddati:</span>
+              <strong id="resPayback">—</strong>
+            </div>
+          </div>
+          <button class="btn btn-primary btn-block" id="calcBtn" data-i18n="calc_btn">Hisoblash</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow" data-i18n="test_eyebrow">Fikrlar</div>
+        <h2 class="section-title" data-i18n="test_title">Mijozlarimiz nima deydi?</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p data-i18n="t1_text">"O'rnatishdan beri 8 oy o'tdi. Elektr hisobim 75% ga kamaydi. Professional jamoa, tez ishladilar."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">АД</div>
+            <div>
+              <div class="testi-name">Alisher Davlatov</div>
+              <div class="testi-city" data-i18n="t1_city">Toshkent, Mirzo Ulug'bek tumani</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p data-i18n="t2_text">"Biznes uchun katta investitsiya edi, lekin 3 yildan keyin to'liq o'zini qopladi. Endi foyda ko'rmoqdamiz."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">МН</div>
+            <div>
+              <div class="testi-name">Malika Nazarova</div>
+              <div class="testi-city" data-i18n="t2_city">Samarqand, savdo markazi egasi</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p data-i18n="t3_text">"Qishloqda elektr muammosi ko'p edi. Endi hatto uzilganda ham uyimiz ishlaydi. Juda mamnunman!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">ОЮ</div>
+            <div>
+              <div class="testi-name">Odil Yusupov</div>
+              <div class="testi-city" data-i18n="t3_city">Farg'ona viloyati</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="section-eyebrow" data-i18n="cont_eyebrow">Aloqa</div>
+          <h2 class="section-title" data-i18n="cont_title">Bepul konsultatsiya oling</h2>
+          <p class="section-body" data-i18n="cont_body">Mutaxassisimiz siz bilan bog'lanib, barcha savollaringizga javob beradi va bepul texnik baholash o'tkazadi.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="ci-icon">📞</span>
+              <div>
+                <div class="ci-label" data-i18n="ci_phone">Telefon</div>
+                <a href="tel:+998712345678" class="ci-value">+998 71 234 56 78</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="ci-icon">✉️</span>
+              <div>
+                <div class="ci-label" data-i18n="ci_email">Email</div>
+                <a href="mailto:info@sunenergy.uz" class="ci-value">info@sunenergy.uz</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="ci-icon">📍</span>
+              <div>
+                <div class="ci-label" data-i18n="ci_addr">Manzil</div>
+                <span class="ci-value" data-i18n="ci_addr_val">Samarqand viloyati, Paxtachi tumani, Ziadin</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrapper">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label data-i18n="f_name">Ismingiz</label>
+                <input type="text" name="name" id="fName" placeholder="Alisher" required />
+              </div>
+              <div class="form-group">
+                <label data-i18n="f_phone">Telefon</label>
+                <input type="tel" name="phone" id="fPhone" placeholder="+998 90 000 00 00" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label data-i18n="f_type">Tizim turi</label>
+              <select name="type" id="fType">
+                <option value="" data-i18n="f_type_opt0">— Tanlang —</option>
+                <option value="home" data-i18n="f_type_opt1">Uy tizimi (3–15 kW)</option>
+                <option value="biz" data-i18n="f_type_opt2">Biznes tizimi (15–100 kW)</option>
+                <option value="ind" data-i18n="f_type_opt3">Sanoat tizimi (100+ kW)</option>
+                <option value="other" data-i18n="f_type_opt4">Boshqa</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label data-i18n="f_msg">Xabar</label>
+              <textarea name="message" id="fMsg" rows="4" placeholder="..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block" data-i18n="f_submit">Ariza yuborish</button>
+            <div class="form-success" id="formSuccess" data-i18n="f_success">✅ Arizangiz qabul qilindi! Tez orada bog'lanamiz.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-sun">☀</span>
+          <span class="logo-text">Sun<strong>Energy</strong></span>
+        </a>
+        <p data-i18n="footer_slogan">O'zbekistonda quyosh energiyasi bo'yicha ishonchli hamkoringiz.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Telegram">✈</a>
+          <a href="#" class="social-link" aria-label="Instagram">◈</a>
+          <a href="#" class="social-link" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4 data-i18n="footer_nav">Navigatsiya</h4>
+          <a href="#about" data-i18n="nav_about">Biz haqimizda</a>
+          <a href="#services" data-i18n="nav_services">Xizmatlar</a>
+          <a href="#how" data-i18n="nav_how">Qanday ishlaydi</a>
+          <a href="#projects" data-i18n="nav_projects">Loyihalar</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer_serv">Xizmatlar</h4>
+          <a href="#" data-i18n="s1_title">Uy tizimlari</a>
+          <a href="#" data-i18n="s2_title">Biznes tizimlari</a>
+          <a href="#" data-i18n="s3_title">Sanoat tizimlari</a>
+          <a href="#" data-i18n="s4_title">Batareya tizimlari</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer_contact">Aloqa</h4>
+          <a href="tel:+998712345678">+998 71 234 56 78</a>
+          <a href="mailto:info@sunenergy.uz">info@sunenergy.uz</a>
+          <span data-i18n="ci_addr_val">Samarqand viloyati, Paxtachi tumani, Ziadin</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span data-i18n="footer_copy">© 2024 Sun Energy. Barcha huquqlar himoyalangan.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
